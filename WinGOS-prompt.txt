@@ -1,0 +1,117 @@
+﻿PROMPT WINGOS - à copier dans un assistant IA, avec les fichiers joints
+(WinGOS-Setup.cmd, et wingos.py + manette.py depuis %LOCALAPPDATA%\WinGOS)
+
+MA DEMANDE DE MODIFICATION (à compléter) :
+...
+
+LE PROJET
+WinGOS est une surcouche gaming pour Windows 10 et 11 64 bits, pour le grand public.
+Ce n'est pas un Windows indépendant ni un Windows modifié à redistribuer.
+Objectif : démarrage et arrêt rapides, système léger, visuel moderne et magnifique.
+Logo : V blanc et cyan (#55E1FA) sur fond noir.
+
+CE QUI EXISTE
+- Installateur en un seul fichier : lancement après 15 s (touche 2 = restaurer),
+  point de restauration, installation de Python et pygame-ce, démarrage automatique,
+  retrait d'une liste d'applications Microsoft, mode Jeu, démarrage rapide,
+  fenêtre de décompte de 60 s puis redémarrage, journal installation.log.
+- Animation du logo (2,5 s), logo officiel sur l’application et ses raccourcis.
+- Mode d’emploi intégré ; Windows + D pour sortir sans quitter.
+- Plan hautes performances pendant la console.
+- Console façon Batocera : carrousel de jaquettes, ajout des jeux un par un,
+  choix de la jaquette, actualisation (Steam + dossier Jeux), retrait d'un jeu.
+- Bureau : fichiers, téléchargements, internet, installation/désinstallation,
+  mises à jour, disques, pilotes, réseau, Bluetooth, son.
+- Alimentation : éteindre, redémarrer.
+- Favoris (LB ou F), tri par catégorie, jeux Epic, jeux rétro via RetroArch
+  (dossier Jeux\Retro), journal erreur.log.
+- Menu Thème : 20 thèmes dont des fonds animés, 3 styles de carrousel, fond d’écran au choix.
+- Changement d'interface : F9 ou Vue+Menu (1 s).
+- Manette en mode bureau : stick droit = souris, R1/RB = clic gauche,
+  R2/RT = clic droit, stick gauche = défilement, Triangle/Y = clavier virtuel,
+  croix directionnelle = choisir, Croix/A = écrire, Carré/X = effacer, Rond/B = fermer.
+
+RÈGLES À GARDER
+- Ne pas retirer la sécurité, les pilotes, Windows Update, le Store, Xbox ni Edge.
+- Ne pas bloquer les mises à jour Windows.
+- Chaque réglage doit pouvoir être restauré.
+- Livrer un seul fichier WinGOS-Setup.cmd.
+- M'expliquer simplement et dire ce qui n'a pas été testé.
+
+ÉTAT ET IDÉES POUR LA SUITE
+- Rien n'a encore été testé sur un vrai Windows ni avec une manette.
+- À faire : tests, mesure de la vitesse, autres émulateurs et lanceurs,
+  recherche par nom, jaquettes en ligne, contrôle manette des réglages,
+  signature de l'installateur, vérification du nom « WinGOS » (marques Microsoft).
+
+TOUT CE QUE J'AI DEMANDÉ (dans l'ordre, orthographe corrigée)
+1. Créer mon système WinGOS à partir de mon logo et de mon cahier des charges, sur la base de
+   Windows : style Batocera, toutes manettes dès qu'elles sont connectées, clavier et souris,
+   une interface gaming et une interface ultra simple pour télécharger, naviguer, installer et
+   gérer les jeux, comme Windows 11 mais ultra léger. Changer d'interface par une touche ou à
+   la manette, contrôler les deux, démarrage le plus rapide, tout codé sans mon intervention.
+2. Un système basé sur la technologie de Windows 11, mais indépendant.
+3. Finalement : sur un système Windows, très important.
+4. Une transformation intégrale de Windows.
+5. Un nouveau système pour le grand public, notre propre Windows.
+6. Logo au démarrage avec une petite animation, interface principale façon Batocera,
+   autre interface pour le bureau, changement avec une touche du clavier.
+7. Un « truc de malade » : le bureau pour installer, télécharger et tout gérer ; l'interface
+   Batocera pour ajouter les jeux un par un, mettre les jaquettes et actualiser la liste.
+8. Le plus léger à l'extrême : retirer les applications Microsoft, garder ce qu'il faut pour
+   manette, clavier et souris, garder la main sur les mises à jour liées au jeu, et un seul
+   fichier à lancer sur Windows qui fait tout.
+9. Sur le bureau : souris au stick droit, clics avec R1 et R2, clavier virtuel avec les flèches,
+   Croix pour écrire, Carré pour effacer, et l'équivalent sur les autres manettes.
+10. Tout se télécharge et s'exécute sans intervention, sans frein aux mises à jour Windows,
+    et le fichier doit se lancer quelle que soit la situation.
+11. Le fichier doit gérer absolument tout ; démarrage et arrêt les plus rapides possible.
+12. Le fichier doit fonctionner sur Windows 10 et Windows 11.
+13. Tout faire de A à Z puis redémarrer tout seul, avec un décompte visible.
+14. Un système extrêmement rapide avec un visuel magnifique et moderne.
+15. Un fichier texte sur le Bureau avec tout ce que l'on a vu, pour pouvoir modifier et
+    améliorer ensuite, avec ce que je t'ai dit.
+16. Ajouter des carrousels, des fonds d’écran et des thèmes à l’interface Batocera.
+17. Corriger et compléter tout ce qui manque par rapport au projet.
+18. Installer les émulateurs avec leurs BIOS. (Émulateurs ajoutés à l’installateur ;
+    BIOS non fournis : chacun dépose les siens dans le dossier system de RetroArch.)
+19. Mettre toutes les installations d’émulateurs existantes. (Une large sélection a été
+    ajoutée ; il est impossible de les avoir tous, et les BIOS restent à fournir.)
+20. Créer des thèmes plus modernes et futuristes, au moins 10 à 20.
+21. Logo officiel sur l’application, mode d’emploi intégré, optimisation gaming au
+    lancement, animation un peu plus longue, Windows + D pour sortir sans quitter.
+
+ÉTAT À LA DERNIÈRE MISE À JOUR (27/12/2026)
+- J'ai installé WinGOS et l'interface me plaît beaucoup. Les retours précis sur la
+  dernière version (logo, mode d'emploi, performance, Windows + D) restent à donner.
+- Les mentions « non testé » plus haut datent d'avant mon installation : seule
+  l'installation est confirmée, pas chaque fonction.
+- Dernière version : 20 thèmes, mode d'emploi (5 pages), tuiles Programmes et Paramètres,
+  logo sur l'application et les raccourcis, animation 2,5 s, instance unique,
+  émulateurs, installation avec progression et reprise, détection Windows To Go.
+
+CONSIGNE À L'ASSISTANT
+Pars des fichiers joints. Ne recrée pas WinGOS de zéro, ne supprime aucune fonction
+existante, et reconstruis WinGOS-Setup.cmd après chaque modification (il contient
+wingos.py, manette.py, le logo, l'icône et ce texte encodés en base64).
+- Mode d’emploi et barre d’aide : noms des boutons adaptés en direct (Xbox,
+  PlayStation, Nintendo, clavier/souris).
+- Commandes console (conventions du jeu vidéo) : A valider, B retour, X options du jeu,
+  Y favori, LB/RB catégories, Menu/Options menu, stick gauche et croix naviguer.
+- Jingle de démarrage rétro-futuriste (remplaçable par WinGOS_data\demarrage.wav).
+- Lancement par tâche planifiée « WinGOS » dès l'ouverture de session.
+- Musique originale par thème (désactivable), son de navigation, attente de la carte son
+  pour le jingle (échec noté dans son.log), pointeur masqué à la manette en console.
+- Sons de navigation originaux (déplacer, valider, retour) différents par thème.
+- Souris et clavier à la manette aussi sur le bureau Windows (WinGOS en arrière-plan),
+  en pause dans les fenêtres plein écran ; L3 + R3 pour forcer ou couper.
+- Performance : plan « WinGOS Ultra » (pas sur batterie), GPU performant pour les jeux .exe
+  et RetroArch. Pas d'overclocking automatique.
+- Choix de la musique (remis à celle du thème quand on change de thème), 8 pistes bonus,
+  musiques personnelles dans WinGOS_data\Musiques.
+- Plan Ultra : boost processeur agressif, PCIe sans économie d’énergie (secteur).
+- Fond plein écran par jeu (fondu, léger mouvement) : illustration Steam téléchargée
+  automatiquement, image « -fond » ou choisie dans les options, sinon la jaquette.
+- Fonds téléchargés aussi pour les jeux Epic, PC (même nom sur Steam) et rétro (libretro).
+- Installation : copie jusqu'à 8 musiques depuis ta machine Batocera (\\BATOCERA\share\music).
+  Aucune musique Batocera n'est distribuée (licence non vérifiée).
